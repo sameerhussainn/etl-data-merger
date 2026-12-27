@@ -1,0 +1,4 @@
+name,email,city
+Anna Example,anna@example.com,Vienna
+Ben Example,ben@example.com,Graz
+,missing-name@example.com,Linz
